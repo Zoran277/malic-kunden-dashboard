@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onboarding · Rechtsanwältin Wendt</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand">
+      <img class="brand-logo" src="assets/logo.png" alt="Malic Service Group" />
+      <div class="brand-sub mono">Kanzlei Wendt · Sand 19, Hamburg</div>
+    </div>
+    <div class="updated">
+      Stand<br><b class="mono" id="updatedValue">wird geladen...</b>
+      <div class="live-badge" id="liveBadge">○ Lade Live-Stand...</div>
+    </div>
+  </div>
+
+  <div class="rail-card">
+    <div class="rail-title">Ihr Weg zum Reinigungspartner</div>
+    <div class="rail">
+      <div class="rail-fill" id="railFill"></div>
+      <button class="stop" data-i="0"><div class="dot mono">1</div><div class="stop-label">Anfrage</div></button>
+      <button class="stop" data-i="1"><div class="dot mono">2</div><div class="stop-label">Angebot</div></button>
+      <button class="stop" data-i="2"><div class="dot mono">3</div><div class="stop-label">Vertrag</div></button>
+      <button class="stop" data-i="3"><div class="dot mono">4</div><div class="stop-label">Objekt&shy;übergabe</div></button>
+      <button class="stop" data-i="4"><div class="dot mono">5</div><div class="stop-label">Ersteinsatz</div></button>
+      <button class="stop" data-i="5"><div class="dot mono">6</div><div class="stop-label">Laufender&nbsp;Betrieb</div></button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2 id="phaseTitle"></h2>
+      <p class="hint" id="phaseHint"></p>
+      <div id="taskList"></div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h2>Status</h2>
+        <div class="stat-row"><span>Aktuelle Phase</span><b class="mono" id="statPhase"></b></div>
+        <div class="stat-row"><span>Start der Zusammenarbeit</span><b class="mono" id="startDateValue">01.08.2026</b></div>
+        <div class="stat-row"><span>Vereinbarte Vergütung</span><b class="mono" id="feeValue">138,64 € netto / Monat</b></div>
+        <div class="stat-row"><span>Nächster Schritt</span><b id="nextStepValue" style="text-align:right;max-width:55%;font-family:'Inter';font-weight:600;">Keine offenen Schritte – laufender Betrieb</b></div>
+      </div>
+      <div class="card contact-card">
+        <h2>Ihr Ansprechpartner</h2>
+        <div class="contact-person">
+          <div class="avatar">ZM</div>
+          <div>
+            <strong style="font-size:14px;display:block;">Zoran Malic</strong>
+            <span class="contact-role">Malic Service Group · Inhaber</span>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a class="btn" href="tel:+4915202726027">Anrufen</a>
+          <button class="btn ghost" id="msgBtn" type="button" aria-expanded="false" aria-controls="msgChoices">Nachricht senden</button>
+          <div class="msg-choices" id="msgChoices" hidden>
+            <a class="btn-chip" href="mailto:zoran@malicservicegroup.de?subject=Onboarding%20Kanzlei%20Wendt%20·%20Sand%2019,%20Hamburg">✉️ E-Mail</a>
+            <a class="btn-chip" href="https://wa.me/4915202726027?text=Hallo%20Zoran%2C%20ich%20habe%20eine%20Frage%20zu%20Kanzlei%20Wendt%20·%20Sand%2019,%20Hamburg" target="_blank" rel="noopener">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>Malic Service Group · Gebäudereinigung & Hausmeisterservice · Hamburg</footer>
+</div>
+
+<script src="assets/dashboard.js"></script>
+<script>
+  initDashboard("wendt", 5);
+</script>
+</body>
+</html>

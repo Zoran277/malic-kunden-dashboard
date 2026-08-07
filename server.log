@@ -1,0 +1,10 @@
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:41] "GET /wendt.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] "GET /wendt.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] "GET /assets/style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] "GET /assets/fonts.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] "GET /assets/logo.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] "GET /assets/dashboard.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] code 404, message File not found
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] "GET /api/portal?slug=wendt HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] code 404, message File not found
+::ffff:127.0.0.1 - - [07/Aug/2026 14:57:48] "GET /favicon.ico HTTP/1.1" 404 -
