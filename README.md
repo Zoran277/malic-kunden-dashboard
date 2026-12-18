@@ -78,28 +78,6 @@ https://DEIN-PROJEKT.vercel.app/richter-treppenhaus.html
 Diese Links **ersetzen** die bisherigen claude.ai-Artefakt-Links – bitte an
 Kunden ab jetzt diese neuen Links weitergeben.
 
-## Vertriebs-Dashboard
-
-`vertrieb.html` zeigt live aus Notion, wie viele Leads es gibt, wie viele
-kontaktiert wurden und wie viele noch offen sind – für die "Lead Liste" und
-die "Fensterreinigung Kampagne" (umschaltbar). Die Seite zeigt nur Zahlen,
-keine Firmennamen.
-
-**Einmalig nötig:** In Notion bei beiden Datenbanken ("Lead Liste" und
-"Fensterreinigung Kampagne", beide auf der Seite Reinigung → Vertrieb)
-**"..." → Connections → Add connections** → dieselbe Integration wie beim
-Kunden-Onboarding auswählen. Sonst zeigt die Seite nur den gespeicherten
-Stand (oben rechts steht dann "Gespeicherter Stand").
-
-So wird gezählt:
-- **Kontaktiert:** Datum bei "kontaktiert am" bzw. "abgesendeter Brief"
-  gesetzt oder ein Vermerk in "Auswählen" (außer "Anrufen").
-- **Offen:** noch nie kontaktiert.
-- **Kunde:** Lead Status "Kunde", Vermerk "Neukunde" oder (Fenster) "Ausführung".
-- **Abgesagt:** "Zufrieden mit der aktuellen RF", "kein Büro",
-  "vor kurzem gewechselt", "Briefe zurückgekommen".
-- Alles andere Kontaktierte zählt als **In Bearbeitung**.
-
 ## Laufender Betrieb
 
 - **Status in Notion ändern → Dashboard aktualisiert sich von selbst**
